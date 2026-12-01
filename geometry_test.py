@@ -8,7 +8,7 @@ import triangle
 class CircleTestCase(unittest.TestCase):
     def test_area_1(self):
         self.assertAlmostEqual(
-            circle.area(1), 3.141592653589793, places=9
+            circle.area(0), 3.141592653589793, places=9
         )
 
     def test_area_3(self):
