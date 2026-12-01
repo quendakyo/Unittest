@@ -1,0 +1,53 @@
+test_area_0 (geometry_test.CircleTestCase) ... ok
+test_area_1 (geometry_test.CircleTestCase) ... ok
+test_area_3 (geometry_test.CircleTestCase) ... ok
+test_perimeter_0 (geometry_test.CircleTestCase) ... ok
+test_perimeter_1 (geometry_test.CircleTestCase) ... ok
+test_perimeter_3 (geometry_test.CircleTestCase) ... ok
+test_area_0_5 (geometry_test.RectangleTestCase) ... ok
+test_area_3_4 (geometry_test.RectangleTestCase) ... ok
+test_area_5_5 (geometry_test.RectangleTestCase) ... ok
+test_perimeter_0_5 (geometry_test.RectangleTestCase) ... FAIL
+test_perimeter_3_4 (geometry_test.RectangleTestCase) ... FAIL
+test_perimeter_5_5 (geometry_test.RectangleTestCase) ... FAIL
+test_area_0 (geometry_test.SquareTestCase) ... ok
+test_area_2 (geometry_test.SquareTestCase) ... ok
+test_area_5 (geometry_test.SquareTestCase) ... ok
+test_perimeter_0 (geometry_test.SquareTestCase) ... ok
+test_perimeter_2 (geometry_test.SquareTestCase) ... ok
+test_perimeter_5 (geometry_test.SquareTestCase) ... ok
+test_area_5_0 (geometry_test.TriangleTestCase) ... ok
+test_area_5_3 (geometry_test.TriangleTestCase) ... ok
+test_area_6_4 (geometry_test.TriangleTestCase) ... ok
+test_perimeter_3_4_5 (geometry_test.TriangleTestCase) ... ok
+test_perimeter_5_5_6 (geometry_test.TriangleTestCase) ... ok
+test_perimeter_6_8_10 (geometry_test.TriangleTestCase) ... ok
+
+======================================================================
+FAIL: test_perimeter_0_5 (geometry_test.RectangleTestCase)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/yura/Documents/geometric_lib/geometry_test.py", line 75, in test_perimeter_0_5
+    self.assertEqual(rectangle.perimeter(0, 5), 10)
+AssertionError: 5 != 10
+
+======================================================================
+FAIL: test_perimeter_3_4 (geometry_test.RectangleTestCase)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/yura/Documents/geometric_lib/geometry_test.py", line 69, in test_perimeter_3_4
+    self.assertEqual(rectangle.perimeter(3, 4), 14)
+AssertionError: 7 != 14
+
+======================================================================
+FAIL: test_perimeter_5_5 (geometry_test.RectangleTestCase)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/yura/Documents/geometric_lib/geometry_test.py", line 72, in test_perimeter_5_5
+    self.assertEqual(rectangle.perimeter(5, 5), 20)
+AssertionError: 10 != 20
+
+----------------------------------------------------------------------
+Ran 24 tests in 0.001s
+
+FAILED (failures=3)
